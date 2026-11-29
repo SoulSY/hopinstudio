@@ -1,0 +1,9 @@
+:root{--bg:#fffaf3;--fg:#1f1d1a;--muted:#6b645b;--accent:#e8892a;--card:#ffffff;--line:#efe6d8}
+@media (prefers-color-scheme:dark){:root{--bg:#17150f;--fg:#f3eee6;--muted:#a59d90;--accent:#f0a24f;--card:#211e17;--line:#332e24}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:720px;margin:0 auto;padding:48px 16px 64px}h1{font-size:2.2rem;line-height:1.15;margin:0 0 8px}
+h2{font-size:1.25rem;margin:40px 0 12px}p{margin:0 0 14px}.muted{color:var(--muted)}a{color:var(--accent)}
+.games{display:grid;gap:12px}.game{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.game h3{margin:0 0 4px;font-size:1.05rem}.game p{margin:0;color:var(--muted)}
+footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);font-size:.9rem;color:var(--muted)}
+footer a{margin-right:14px}
