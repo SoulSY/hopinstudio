@@ -1,0 +1,10 @@
+.links h1{font-size:1.8rem}
+.list{display:grid;gap:12px;margin:24px 0 12px}
+.row{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;color:var(--fg);text-decoration:none}
+.row:hover{border-color:var(--accent)}
+.row img{width:64px;height:64px;border-radius:12px;flex:none}
+.row .text{display:flex;flex-direction:column;min-width:0;flex:1}
+.row .name{font-weight:650}
+.row .desc{color:var(--muted);font-size:.9rem;line-height:1.4}
+.row .go{flex:none;background:var(--accent);color:#fff;font-weight:650;border-radius:999px;padding:6px 14px;font-size:.9rem}
+.row.discord{justify-content:space-between}
